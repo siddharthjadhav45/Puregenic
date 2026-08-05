@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Puregenic Floor Cleaner - Puregenic</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="ImgVid/Logos/Logo.JPG" alt="Puregenic Logo" class="logo-image">
+                <span>Puregenic</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="products.html" class="nav-link">Products</a>
+                </li>
+                <li class="nav-item">
+                    <a href="catalogue.html" class="nav-link">Catalogue</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">About Us</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+                <li class="nav-item">
+                    <a href="cart.html" class="nav-link cart-link">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Product Detail Section -->
+    <section class="product-detail">
+        <div class="container">
+            <div class="product-detail-container">
+                <!-- Left Side (Now Images) -->
+                <div class="product-detail-left">
+                    <div class="product-images">
+                        <div class="main-image">
+                            <img id="mainProductImage" src="ImgVid/FloorCleaner/Lemon/MainFloorLemon.png" alt="Puregenic Floor Cleaner">
+                        </div>
+                        <div class="thumbnail-images">
+                            <img src="ImgVid/FloorCleaner/Lemon/FloorLemon_2.png" alt="Product View 1" onclick="changeImage('ImgVid/FloorCleaner/Lemon/FloorLemon_2.png')" class="thumbnail active">
+                            <img src="ImgVid/FloorCleaner/Lemon/FloorLemon_3.png" alt="Product View 2" onclick="changeImage('ImgVid/FloorCleaner/Lemon/FloorLemon_3.png')" class="thumbnail">
+                            <img src="ImgVid/FloorCleaner/Lemon/FloorLemon_4.png" alt="Product View 3" onclick="changeImage('ImgVid/FloorCleaner/Lemon/FloorLemon_4.png')" class="thumbnail">
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Right Side (Now Product Info) -->
+                <div class="product-detail-right">
+                    <div class="product-detail-info">
+                        <h1 class="product-title">Puregenic Floor Cleaner</h1>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(5.0/5)</span>
+                        </div>
+                        
+                        <div class="product-description">
+                            <h3>Description</h3>
+                            <p>Puregenic Floor Cleaner is your ultimate solution for maintaining spotless, hygienic floors. Our advanced formula effectively removes dirt, grime, and bacteria while leaving behind a refreshing fragrance. Safe for all types of flooring including tiles, marble, and wooden surfaces.</p>
+                        </div>
+                        
+                        <div class="product-features">
+                            <h3>Key Features</h3>
+                            <ul>
+                                <li><i class="fas fa-check"></i> Effective on all floor types</li>
+                                <li><i class="fas fa-check"></i> Kills 99.9% of germs and bacteria</li>
+                                <li><i class="fas fa-check"></i> Long-lasting fresh fragrance</li>
+                                <li><i class="fas fa-check"></i> No-rinse formula for quick cleaning</li>
+                                <li><i class="fas fa-check"></i> pH balanced and non-corrosive</li>
+                                <li><i class="fas fa-check"></i> Eco-friendly and biodegradable</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="product-usage">
+                            <h3>How To Use</h3>
+                            <ol>
+                                <li>Add 2-3 capfuls of Puregenic Floor Cleaner to half a bucket of water</li>
+                                <li>Mix well to create a cleaning solution</li>
+                                <li>Mop the floor thoroughly with the solution</li>
+                                <li>For tough stains, apply undiluted cleaner and let sit for 5 minutes</li>
+                                <li>No need to rinse - enjoy your sparkling clean floor</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="product-purchase">
+                            <div class="price-display">
+                                <span class="price-label">Price:</span>
+                                <div class="price-container">
+                                    <span class="mrp-price">₹99</span>
+                                    <span class="price-value">₹75</span>
+                                </div>
+                            </div>
+                            
+                            <div class="quantity-selector">
+                                <label for="quantity">Quantity:</label>
+                                <div class="quantity-controls">
+                                    <button class="quantity-btn minus" onclick="changeQuantity(-1)">-</button>
+                                    <input type="number" id="quantity" value="1" min="1" max="10">
+                                    <button class="quantity-btn plus" onclick="changeQuantity(1)">+</button>
+                                </div>
+                            </div>
+                            
+                            <div class="product-options">
+                                <div class="option-group">
+                                    <label for="size">Size:</label>
+                                    <select id="size" onchange="updatePrice()">
+                                        <option value="500ml" data-price="75">500ml - ₹99</option>
+                                        <option value="5liters" data-price="199">5 Liters - ₹399</option>
+                                    </select>
+                                </div>
+                                <div class="option-group">
+                                    <label for="flavor">Flavor:</label>
+                                    <select id="flavor" onchange="updateFlavorImages()">
+                                        <option value="lemon">Lemon</option>
+                                        <option value="lavender">Lavender</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <button class="btn-add-cart" onclick="addToCartWithOptions()">
+                                <i class="fas fa-shopping-cart"></i>
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Related Products -->
+    <section class="related-products">
+        <div class="container">
+            <h2>Related Products</h2>
+            <div class="products-grid">
+                <div class="product-card" onclick="window.location.href='dishwash.html'" style="cursor: pointer;">
+                    <div class="product-image">
+                        <img src="ImgVid/ProductPage/MainDish.png" alt="Puregenic Dish Wash">
+                    </div>
+                    <div class="product-info">
+                        <h3>Puregenic Dish Wash</h3>
+                        <p>Tough on grease, gentle on hands</p>
+                        <a href="dishwash.html" class="btn-secondary" onclick="event.stopPropagation()">View Details</a>
+                    </div>
+                </div>
+                
+                <div class="product-card" onclick="window.location.href='glasscleaner.html'" style="cursor: pointer;">
+                    <div class="product-image">
+                        <img src="ImgVid/ProductPage/MainGlass.png" alt="Puregenic Glass Cleaner">
+                    </div>
+                    <div class="product-info">
+                        <h3>Puregenic Glass Cleaner</h3>
+                        <p>Crystal clear shine, streak-free</p>
+                        <a href="glasscleaner.html" class="btn-secondary" onclick="event.stopPropagation()">View Details</a>
+                    </div>
+                </div>
+                
+                <div class="product-card" onclick="window.location.href='handwash.html'" style="cursor: pointer;">
+                    <div class="product-image">
+                        <img src="ImgVid/ProductPage/MainHand.png" alt="Puregenic Handwash">
+                    </div>
+                    <div class="product-info">
+                        <h3>Puregenic Handwash</h3>
+                        <p>Gentle care for your hands</p>
+                        <a href="handwash.html" class="btn-secondary" onclick="event.stopPropagation()">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="ImgVid/Logos/Logo.JPG" alt="Puregenic Logo" class="footer-logo-image">
+                        <span>Puregenic</span>
+                    </div>
+                    <p>Clean living starts here. Premium cleaning solutions for a healthier home.</p>
+                    <div class="social-icons">
+                        <a href="https://www.instagram.com/puregenic._?igsh=bnhrMjZncmM1ZW84" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://facebook.com/puregenic" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="https://youtube.com/@puregenic?si=aTHkEhTuhnK2VzTk" target="_blank"><i class="fab fa-youtube"></i></a>
+                        <a href="https://wa.me/919309962647" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-phone"></i> <a href="tel:+919309962647" onclick="makeCall('+919309962647')">+91 93099 62647</a></li>
+                        <li><i class="fas fa-envelope"></i> <a href="mailto:info@puregenic.com" onclick="openEmail('info@puregenic.com')">info@puregenic.com</a></li>
+                        <li><i class="fas fa-map-marker-alt"></i> <a href="https://maps.app.goo.gl/vaq2sPC59XiznVtw9?g_st=iw" target="_blank" onclick="openMap('https://maps.app.goo.gl/vaq2sPC59XiznVtw9?g_st=iw')">Puregenic 1382 E Ward, Shahunagar,Rajarampuri Kolhapur. - 416008</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Puregenic. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script>
+        // Product-specific JavaScript
+        function updatePrice() {
+            const sizeSelect = document.getElementById('size');
+            const selectedOption = sizeSelect.options[sizeSelect.selectedIndex];
+            const price = selectedOption.dataset.price;
+            const priceValue = document.querySelector('.price-value');
+            priceValue.textContent = `₹${price}`;
+        }
+        
+        function updateFlavorImages() {
+            const flavor = document.getElementById('flavor').value;
+            const mainImage = document.getElementById('mainProductImage');
+            const thumbnailContainer = document.querySelector('.thumbnail-images');
+            
+            // Define image paths for each flavor
+            const flavorImages = {
+                lemon: {
+                    main: 'ImgVid/FloorCleaner/Lemon/MainFloorLemon.png',
+                    thumbnails: [
+                        'ImgVid/FloorCleaner/Lemon/FloorLemon_2.png',
+                        'ImgVid/FloorCleaner/Lemon/FloorLemon_3.png',
+                        'ImgVid/FloorCleaner/Lemon/FloorLemon_4.png'
+                    ]
+                },
+                lavender: {
+                    main: 'ImgVid/FloorCleaner/MainFloor.png',
+                    thumbnails: [
+                        'ImgVid/FloorCleaner/Lavender/FloorLavender_2.png',
+                        'ImgVid/FloorCleaner/Lavender/FloorLavender_3.png',
+                        'ImgVid/FloorCleaner/Lavender/FloorLavender_4.png'
+                    ]
+                }
+            };
+            
+            // Update main image with fade effect
+            mainImage.style.opacity = '0';
+            setTimeout(() => {
+                mainImage.src = flavorImages[flavor].main;
+                mainImage.style.opacity = '1';
+            }, 300);
+            
+            // Update thumbnails
+            thumbnailContainer.innerHTML = '';
+            flavorImages[flavor].thumbnails.forEach((src, index) => {
+                const img = document.createElement('img');
+                img.src = src;
+                img.alt = `Product View ${index + 1}`;
+                img.className = 'thumbnail' + (index === 0 ? ' active' : '');
+                img.onclick = function() { changeImage(src); };
+                thumbnailContainer.appendChild(img);
+            });
+        }
+        
+        function addToCartWithOptions() {
+            const size = document.getElementById('size').value;
+            const flavor = document.getElementById('flavor').value;
+            const quantity = document.getElementById('quantity').value;
+            const sizeSelect = document.getElementById('size');
+            const selectedOption = sizeSelect.options[sizeSelect.selectedIndex];
+            const price = parseInt(selectedOption.dataset.price);
+            
+            const productName = `Puregenic Floor Cleaner (${size}, ${flavor})`;
+            
+            // Get the current main image
+            const mainImage = document.getElementById('mainProductImage');
+            const currentImage = mainImage ? mainImage.src : 'ImgVid/FloorCleaner/MainFloor.png';
+            
+            // Add to cart with custom options and current image
+            if (typeof addToCart === 'function') {
+                addToCart(productName, price, currentImage);
+            }
+        }
+        
+        function changeImage(imageSrc) {
+            const mainImage = document.getElementById('mainProductImage');
+            mainImage.style.opacity = '0';
+            
+            setTimeout(() => {
+                mainImage.src = imageSrc;
+                updateImageBackground(imageSrc);
+                mainImage.style.opacity = '1';
+            }, 300);
+            
+            // Update thumbnail active states
+            document.querySelectorAll('.thumbnail').forEach(thumb => {
+                thumb.classList.remove('active');
+                if (thumb.src.includes(imageSrc.split('/').pop())) {
+                    thumb.classList.add('active');
+                }
+            });
+        }
+        
+        function updateImageBackground(imageSrc) {
+            const mainImage = document.getElementById('mainProductImage');
+            const backgroundColors = {
+                'MainFloor.png': '#e8f5e8',           // Light green for main floor
+                'FloorLemon_2.png': '#fff3e0',       // Light orange for lemon variant 2
+                'FloorLemon_3.png': '#e3f2fd',       // Light blue for lemon variant 3
+                'FloorLemon_4.png': '#f3e5f5',       // Light purple for lemon variant 4
+                'FloorLavender_2.png': '#f3e5f5',    // Light purple for lavender variant 2
+                'FloorLavender_3.png': '#e8f5e8',    // Light green for lavender variant 3
+                'FloorLavender_4.png': '#fff3e0'     // Light orange for lavender variant 4
+            };
+            
+            const imageName = imageSrc.split('/').pop();
+            const bgColor = backgroundColors[imageName] || '#f8f9fa';
+            mainImage.style.backgroundColor = bgColor;
+        }
+        
+        function changeQuantity(change) {
+            const quantityInput = document.getElementById('quantity');
+            let newValue = parseInt(quantityInput.value) + change;
+            if (newValue >= 1 && newValue <= 10) {
+                quantityInput.value = newValue;
+            }
+        }
+        
+        // Initialize with lemon flavor images on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            updateFlavorImages();
+            updateImageBackground('ImgVid/FloorCleaner/MainFloor.png');
+        });
+        
+        function updateCartCount() {
+            const cart = JSON.parse(localStorage.getItem('puregenicCart') || '[]');
+            const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
+            const cartCountElements = document.querySelectorAll('.cart-count');
+            cartCountElements.forEach(element => {
+                element.textContent = totalItems;
+            });
+        }
+        
+        function showNotification(message) {
+            // Create notification element
+            const notification = document.createElement('div');
+            notification.className = 'notification';
+            notification.textContent = message;
+            notification.style.cssText = `
+                position: fixed;
+                top: 20px;
+                right: 20px;
+                background: #27ae60;
+                color: white;
+                padding: 15px 20px;
+                border-radius: 8px;
+                z-index: 10000;
+                animation: slideIn 0.3s ease;
+            `;
+            
+            document.body.appendChild(notification);
+            
+            setTimeout(() => {
+                notification.remove();
+            }, 3000);
+        }
+        
+        // Update cart count on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            updateCartCount();
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Puregenic Glass Cleaner - Puregenic</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="ImgVid/Logos/Logo.JPG" alt="Puregenic Logo" class="logo-image">
+                <span>Puregenic</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="products.html" class="nav-link">Products</a>
+                </li>
+                <li class="nav-item">
+                    <a href="catalogue.html" class="nav-link">Catalogue</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">About Us</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+                <li class="nav-item">
+                    <a href="cart.html" class="nav-link cart-link">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Product Detail Section -->
+    <section class="product-detail">
+        <div class="container">
+            <div class="product-detail-container">
+                <!-- Left Side (Now Images) -->
+                <div class="product-detail-left">
+                    <div class="product-images">
+                        <div class="main-image">
+                            <img id="mainProductImage" src="ImgVid/GlassCleaner/MainGlass.png" alt="Puregenic Glass Cleaner">
+                        </div>
+                        <div class="thumbnail-images">
+                            <img src="ImgVid/GlassCleaner/Glass_2.png" alt="Product View 1" onclick="changeImage('ImgVid/GlassCleaner/Glass_2.png')" class="thumbnail active">
+                            <img src="ImgVid/GlassCleaner/Glass_3.png" alt="Product View 2" onclick="changeImage('ImgVid/GlassCleaner/Glass_3.png')" class="thumbnail">
+                            <img src="ImgVid/GlassCleaner/Glass_4.png" alt="Product View 3" onclick="changeImage('ImgVid/GlassCleaner/Glass_4.png')" class="thumbnail">
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Right Side (Now Product Info) -->
+                <div class="product-detail-right">
+                    <div class="product-detail-info">
+                        <h1 class="product-title">Puregenic Glass Cleaner</h1>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(4.7/5)</span>
+                        </div>
+                        
+                        <div class="product-description">
+                            <h3>Description</h3>
+                            <p>Puregenic Glass Cleaner delivers streak-free, crystal clear shine on all glass surfaces. Our ammonia-free formula ensures safety while providing powerful cleaning action that removes fingerprints, smudges, and dirt effortlessly.</p>
+                        </div>
+                        
+                        <div class="product-features">
+                            <h3>Key Features</h3>
+                            <ul>
+                                <li><i class="fas fa-check"></i> Streak-free crystal clear shine</li>
+                                <li><i class="fas fa-check"></i> Ammonia-free and safe formula</li>
+                                <li><i class="fas fa-check"></i> Fast-drying formula</li>
+                                <li><i class="fas fa-check"></i> Anti-static properties</li>
+                                <li><i class="fas fa-check"></i> Fresh citrus fragrance</li>
+                                <li><i class="fas fa-check"></i> Safe for tinted windows</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="product-usage">
+                            <h3>How To Use</h3>
+                            <ol>
+                                <li>Spray directly on glass surface from 6-8 inches away</li>
+                                <li>Wipe with clean, lint-free cloth or paper towel</li>
+                                <li>For best results, use microfiber cloth</li>
+                                <li>Buff dry to achieve streak-free shine</li>
+                                <li>Use on windows, mirrors, and glass surfaces</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="product-price-section">
+                            <div class="product-pricing-detail">
+                                <span class="mrp-price">₹75</span>
+                                <span class="product-price">₹99</span>
+                            </div>
+                            
+                        </div>
+                        
+                        <div class="purchase-section">
+                            <div class="quantity-selector">
+                                <label for="quantity">Quantity:</label>
+                                <div class="quantity-controls">
+                                    <button class="quantity-btn minus" onclick="changeQuantity(-1)">-</button>
+                                    <input type="number" id="quantity" value="1" min="1" max="10">
+                                    <button class="quantity-btn plus" onclick="changeQuantity(1)">+</button>
+                                </div>
+                            </div>
+                            
+                            <div class="product-options">
+                                <div class="option-group">
+                                    <label for="size">Size:</label>
+                                    <select id="size" onchange="updatePrice()">
+                                        <option value="500ml" data-price="75">500ml - ₹99</option>
+                                        <option value="5liters" data-price="199">5 Liters - ₹399</option>
+                                    </select>
+                                </div>
+                                <!-- <div class="option-group">
+                                    <label for="flavor">Flavor:</label>
+                                    <select id="flavor">
+                                        <option value="lemon">Lemon</option>
+                                        <option value="lavender">Lavender</option>
+                                    </select>
+                                </div> -->
+                            </div>
+                            
+                            <button class="btn-add-cart" onclick="addToCartWithOptions()">
+                                <i class="fas fa-shopping-cart"></i>
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Related Products -->
+    <section class="related-products">
+        <div class="container">
+            <h2>Related Products</h2>
+            <div class="products-grid">
+                <div class="product-card" onclick="window.location.href='dishwash.html'" style="cursor: pointer;">
+                    <div class="product-image">
+                        <img src="ImgVid/ProductPage/MainDish.png" alt="Puregenic Dish Wash">
+                    </div>
+                    <div class="product-info">
+                        <h3>Puregenic Dish Wash</h3>
+                        <p>Tough on grease, gentle on hands</p>
+                        <a href="dishwash.html" class="btn-secondary" onclick="event.stopPropagation()">View Details</a>
+                    </div>
+                </div>
+                
+                <div class="product-card" onclick="window.location.href='floorcleaner.html'" style="cursor: pointer;">
+                    <div class="product-image">
+                        <img src="ImgVid/ProductPage/MainFloor.png" alt="Puregenic Floor Cleaner">
+                    </div>
+                    <div class="product-info">
+                        <h3>Puregenic Floor Cleaner</h3>
+                        <p>Sparkling clean floors, every time</p>
+                        <a href="floorcleaner.html" class="btn-secondary" onclick="event.stopPropagation()">View Details</a>
+                    </div>
+                </div>
+                
+                <div class="product-card" onclick="window.location.href='handwash.html'" style="cursor: pointer;">
+                    <div class="product-image">
+                        <img src="ImgVid/ProductPage/MainHand.png" alt="Puregenic Handwash">
+                    </div>
+                    <div class="product-info">
+                        <h3>Puregenic Handwash</h3>
+                        <p>Gentle care for your hands</p>
+                        <a href="handwash.html" class="btn-secondary" onclick="event.stopPropagation()">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="ImgVid/Logos/Logo.JPG" alt="Puregenic Logo" class="footer-logo-image">
+                        <span>Puregenic</span>
+                    </div>
+                    <p>Clean living starts here. Premium cleaning solutions for a healthier home.</p>
+                    <div class="social-icons">
+                        <a href="https://www.instagram.com/puregenic._?igsh=bnhrMjZncmM1ZW84" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://facebook.com/puregenic" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="https://youtube.com/@puregenic?si=aTHkEhTuhnK2VzTk" target="_blank"><i class="fab fa-youtube"></i></a>
+                        <a href="https://wa.me/919309962647" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-phone"></i> <a href="tel:+919309962647" onclick="makeCall('+919309962647')">+91 93099 62647</a></li>
+                        <li><i class="fas fa-envelope"></i> <a href="mailto:info@puregenic.com" onclick="openEmail('info@puregenic.com')">info@puregenic.com</a></li>
+                        <li><i class="fas fa-map-marker-alt"></i> <a href="https://maps.app.goo.gl/vaq2sPC59XiznVtw9?g_st=iw" target="_blank" onclick="openMap('https://maps.app.goo.gl/vaq2sPC59XiznVtw9?g_st=iw')">Puregenic 1382 E Ward, Shahunagar,Rajarampuri Kolhapur. - 416008</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Puregenic. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script>
+        // Product-specific JavaScript
+        function updatePrice() {
+            const sizeSelect = document.getElementById('size');
+            const selectedOption = sizeSelect.options[sizeSelect.selectedIndex];
+            const price = selectedOption.dataset.price;
+            const priceValue = document.querySelector('.product-price');
+            priceValue.textContent = `₹${price}`;
+        }
+        
+        function changeImage(imageSrc) {
+            const mainImage = document.getElementById('mainProductImage');
+            mainImage.style.opacity = '0';
+            
+            setTimeout(() => {
+                mainImage.src = imageSrc;
+                updateImageBackground(imageSrc);
+                mainImage.style.opacity = '1';
+            }, 300);
+            
+            // Update thumbnail active states
+            document.querySelectorAll('.thumbnail').forEach(thumb => {
+                thumb.classList.remove('active');
+                if (thumb.src.includes(imageSrc.split('/').pop())) {
+                    thumb.classList.add('active');
+                }
+            });
+        }
+        
+        function updateImageBackground(imageSrc) {
+            const mainImage = document.getElementById('mainProductImage');
+            const backgroundColors = {
+                'MainGlass.png': '#e1f5fe',       // Light cyan for main glass
+                'Glass_2.png': '#f3e5f5',        // Light purple for glass variant 2
+                'Glass_3.png': '#e8f5e8',        // Light green for glass variant 3
+                'Glass_4.png': '#fff3e0'         // Light orange for glass variant 4
+            };
+            
+            const imageName = imageSrc.split('/').pop();
+            const bgColor = backgroundColors[imageName] || '#f8f9fa';
+            mainImage.style.backgroundColor = bgColor;
+        }
+        
+        function addToCartWithOptions() {
+            const size = document.getElementById('size').value;
+            const flavor = 'Lemon'; // Default flavor since flavor dropdown is commented out
+            const quantity = document.getElementById('quantity').value;
+            const sizeSelect = document.getElementById('size');
+            const selectedOption = sizeSelect.options[sizeSelect.selectedIndex];
+            const price = parseInt(selectedOption.dataset.price);
+            
+            const productName = `Puregenic Glass Cleaner (${size}, ${flavor})`;
+            
+            // Get the current main image
+            const mainImage = document.getElementById('mainProductImage');
+            const currentImage = mainImage ? mainImage.src : 'ImgVid/GlassCleaner/MainGlass.png';
+            
+            // Add to cart with custom options and current image
+            if (typeof addToCart === 'function') {
+                addToCart(productName, price, currentImage);
+            }
+        }
+        
+        function changeQuantity(change) {
+            const quantityInput = document.getElementById('quantity');
+            let newValue = parseInt(quantityInput.value) + change;
+            if (newValue >= 1 && newValue <= 10) {
+                quantityInput.value = newValue;
+            }
+        }
+        
+        // Initialize on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            updatePrice();
+            updateImageBackground('ImgVid/GlassCleaner/MainGlass.png');
+        });
+    </script>
+</body>
+</html>

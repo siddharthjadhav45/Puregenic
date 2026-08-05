@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - Puregenic</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="ImgVid/Logos/Logo.JPG" alt="Puregenic Logo" class="logo-image">
+                <span>Puregenic</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="products.html" class="nav-link">Products</a>
+                </li>
+                <li class="nav-item">
+                    <a href="catalogue.html" class="nav-link">Catalogue</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">About Us</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+                <li class="nav-item">
+                    <a href="cart.html" class="nav-link cart-link">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Cart Section -->
+    <section class="cart-section">
+        <div class="container">
+            <h1 class="page-title">Shopping Cart</h1>
+            
+            <div class="cart-container">
+                <div class="cart-items" id="cartItems">
+                    <!-- Cart items will be dynamically inserted here -->
+                    <div class="empty-cart" id="emptyCart">
+                        <i class="fas fa-shopping-cart"></i>
+                        <h3>Your cart is empty</h3>
+                        <p>Add some products to get started!</p>
+                        <a href="products.html" class="btn-primary">Shop Now</a>
+                    </div>
+                </div>
+                
+                <div class="cart-summary" id="cartSummary" style="display: none;">
+                    <div class="summary-card">
+                        <h3>Order Summary</h3>
+                        <div class="summary-row">
+                            <span>Subtotal:</span>
+                            <span id="subtotal">₹0</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>SGST (9%):</span>
+                            <span id="sgst">₹0</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>CGST (9%):</span>
+                            <span id="cgst">₹0</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Delivery:</span>
+                            <span>FREE</span>
+                        </div>
+                        <div class="summary-row total">
+                            <span>Total:</span>
+                            <span id="total">₹0</span>
+                        </div>
+                        <button class="btn-confirm-order" onclick="showOrderForm()">
+                            <i class="fas fa-check-circle"></i>
+                            Confirm Order
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Form Modal -->
+    <div class="modal" id="orderModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Confirm Your Order</h2>
+                <span class="close" onclick="closeOrderForm()">&times;</span>
+            </div>
+            <form id="orderForm" onsubmit="placeOrder(event)">
+                <div class="form-group">
+                    <label for="fullName">Full Name *</label>
+                    <input type="text" id="fullName" name="fullName" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="mobileNumber">Mobile Number *</label>
+                    <input type="tel" id="mobileNumber" name="mobileNumber" pattern="[0-9]{10}" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="buildingNumber">Building Number *</label>
+                    <input type="text" id="buildingNumber" name="buildingNumber" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="streetName">Street Name *</label>
+                    <input type="text" id="streetName" name="streetName" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="city">City *</label>
+                    <input type="text" id="city" name="city" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="state">State *</label>
+                    <input type="text" id="state" name="state" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="pincode">Pincode *</label>
+                    <input type="text" id="pincode" name="pincode" pattern="[0-9]{6}" required>
+                </div>
+
+                <!-- Alert Message -->
+                    <h2>Alart !</h2>
+                    <h5>To Confirm Your Order.</h5>
+                    <h5>First click on Place Order Button</h5>
+                    <h5>After Redirect on WhatsApp Click on Send Button</h5>
+                    <h5>Without Sending Conform Message Your Order Will Not Be Confirmed</h5>
+                    
+                    
+                <div class="form-actions">
+                    <button type="button" class="btn-secondary" onclick="closeOrderForm()">Cancel</button>
+                    <button type="submit" class="btn-primary">
+                        <i class="fas fa-whatsapp"></i>
+                        Place Order
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="ImgVid/Logos/Logo.JPG" alt="Puregenic Logo" class="footer-logo-image">
+                        <span>Puregenic</span>
+                    </div>
+                    <p>Clean living starts here. Premium cleaning solutions for a healthier home.</p>
+                    <div class="social-icons">
+                        <a href="https://www.instagram.com/puregenic._?igsh=bnhrMjZncmM1ZW84" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://facebook.com/puregenic" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="https://youtube.com/@puregenic?si=aTHkEhTuhnK2VzTk" target="_blank"><i class="fab fa-youtube"></i></a>
+                        <a href="https://wa.me/919309962647" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-phone"></i> <a href="tel:+919309962647" onclick="makeCall('+919309962647')">+91 93099 62647</a></li>
+                        <li><i class="fas fa-envelope"></i> <a href="mailto:info@puregenic.com" onclick="openEmail('info@puregenic.com')">info@puregenic.com</a></li>
+                        <li><i class="fas fa-map-marker-alt"></i> <a href="https://maps.app.goo.gl/vaq2sPC59XiznVtw9?g_st=iw" target="_blank" onclick="openMap('https://maps.app.goo.gl/vaq2sPC59XiznVtw9?g_st=iw')">Puregenic 1382 E Ward, Shahunagar,Rajarampuri Kolhapur. - 416008</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Puregenic. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

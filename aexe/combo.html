@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Puregenic Combo 5 in 1 - Puregenic</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="ImgVid/Logos/Logo.JPG" alt="Puregenic Logo" class="logo-image">
+                <span>Puregenic</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" onclick="showWholesalePopup(); return false;" class="nav-link">Products</a>
+                </li>
+                <li class="nav-item">
+                    <a href="catalogue.html" class="nav-link">Catalogue</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">About Us</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+                <li class="nav-item">
+                    <a href="cart.html" class="nav-link cart-link">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Puregenic Combo 5 in 1</h1>
+            <p>Complete cleaning solution pack with 5 essential products in one value pack</p>
+        </div>
+    </section>
+
+    <!-- Product Details -->
+    <section class="product-details">
+        <div class="container">
+            <div class="product-detail-container">
+                <div class="product-images">
+                    <div class="main-product-image">
+                        <img src="ImgVid\ComboPage\ComboMain.png" alt="Puregenic Combo Pack" id="mainProductImage">
+                    </div>
+                    <!--<div class="thumbnail-container">
+                        <img src="ImgVid/ComboPage/MainDish.png" alt="Combo Pack" class="thumbnail active" onclick="changeImage('ImgVid/ComboPage/MainDish.png')">
+                        <img src="ImgVid/ComboPage/DishWash_2.png" alt="Combo Pack View 2" class="thumbnail" onclick="changeImage('ImgVid/ComboPage/DishWash_2.png')">
+                        <img src="ImgVid/ComboPage/DishWash_3.png" alt="Combo Pack View 3" class="thumbnail" onclick="changeImage('ImgVid/ComboPage/DishWash_3.png')">
+                        <img src="ImgVid/ComboPage/DishWash_4.png" alt="Combo Pack View 4" class="thumbnail" onclick="changeImage('ImgVid/ComboPage/DishWash_4.png')">
+                    </div>-->
+                </div>
+                
+                <div class="product-info-section">
+                    <div class="product-title-section">
+                        <h1 class="product-title">Puregenic Combo 5 in 1</h1>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>4.5 (324 Reviews)</span>
+                        </div>
+                    </div>
+                    
+                    <div class="product-price-section">
+                        <div class="product-pricing-detail">
+                            <span class="price-value">₹349</span>
+                            <span class="mrp-price">₹499</span>
+                        </div>
+                        <div class="product-savings">Save 30% - MRP ₹499</div>
+                    </div>
+                    
+                    <div class="product-description">
+                        <h2>Complete Cleaning Solution Pack</h2>
+                        <p>Get all 5 essential Puregenic cleaning products in one convenient value pack. This combo includes:</p>
+                        <ul>
+                            <li><strong>Puregenic Dish Wash</strong> - Tough on grease, gentle on hands</li>
+                            <li><strong>Puregenic Floor Cleaner</strong> - Clean and shiny floors</li>
+                            <li><strong>Puregenic Glass Cleaner</strong> - Streak-free shine on glass surfaces</li>
+                            <li><strong>Puregenic Toilet Cleaner</strong> - Powerful toilet cleaning action</li>
+                            <li><strong>Puregenic Handwash</strong> - Gentle care for your hands</li>
+                        </ul>
+                        <p><strong>Perfect for:</strong> Complete home cleaning solution or for those who want to try all our premium products at a great value price.</p>
+                    </div>
+                    
+                    <div class="product-features">
+                        <h2>Key Features</h2>
+                        <div class="features-grid">
+                            <div class="feature-item">
+                                <i class="fas fa-check-circle feature-icon"></i>
+                                <span>5 Essential Products</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-check-circle feature-icon"></i>
+                                <span>30% Savings</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-check-circle feature-icon"></i>
+                                <span>Complete Home Solution</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="purchase-section">
+                        <div class="quantity-selector">
+                            <label for="quantity">Quantity:</label>
+                            <div class="quantity-controls">
+                                <button class="quantity-btn minus" onclick="changeQuantity(-1)">-</button>
+                                <input type="number" id="quantity" value="1" min="1" max="10">
+                                <button class="quantity-btn plus" onclick="changeQuantity(1)">+</button>
+                            </div>
+                        </div>
+                        
+                        <div class="product-options">
+                            <div class="option-group">
+                                <label for="size">Size:</label>
+                                <select id="size" onchange="updatePrice()">
+                                    <option value="pack" data-price="349">5 in 1 Pack - ₹349</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <button class="btn-add-cart" onclick="addToCartWithOptions()">
+                            <i class="fas fa-shopping-cart"></i>
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Related Products -->
+    <section class="related-products">
+        <div class="container">
+            <h2>Individual Products</h2>
+            <div class="products-grid">
+                <div class="product-card" data-category="kitchen" data-price="199" data-original-order="0" onclick="window.location.href='dishwash.html'" style="cursor: pointer;">
+                    <div class="product-image">
+                        <img src="ImgVid/ProductPage/MainDish.png" alt="Puregenic Dish Wash">
+                        <div class="product-badge">Best Seller</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Puregenic Dish Wash</h3>
+                        <p class="product-tagline">Tough on grease, gentle on hands</p>
+                        <div class="product-pricing">
+                            <span class="product-price">₹75</span>
+                            <span class="mrp-price">₹99</span>
+                        </div>
+                        <a href="dishwash.html" class="btn-primary" onclick="event.stopPropagation()">View Details</a>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-category="floor" data-price="249" data-original-order="1" onclick="window.location.href='floorcleaner.html'" style="cursor: pointer;">
+                    <div class="product-image">
+                        <img src="ImgVid/ProductPage/MainFloor.png" alt="Puregenic Floor Cleaner">
+                    </div>
+                    <div class="product-info">
+                        <h3>Puregenic Floor Cleaner</h3>
+                        <p class="product-tagline">Clean and shiny floors</p>
+                        <div class="product-pricing">
+                            <span class="product-price">₹75</span>
+                            <span class="mrp-price">₹99</span>
+                        </div>
+                        <a href="floorcleaner.html" class="btn-primary" onclick="event.stopPropagation()">View Details</a>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-category="glass" data-price="179" data-original-order="2" onclick="window.location.href='glasscleaner.html'" style="cursor: pointer;">
+                    <div class="product-image">
+                        <img src="ImgVid/ProductPage/MainGlass.png" alt="Puregenic Glass Cleaner">
+                    </div>
+                    <div class="product-info">
+                        <h3>Puregenic Glass Cleaner</h3>
+                        <p class="product-tagline">Streak-free shine</p>
+                        <div class="product-pricing">
+                            <span class="product-value">₹75</span>
+                            <span class="mrp-price">₹99</span>
+                        </div>
+                        <a href="glasscleaner.html" class="btn-primary" onclick="event.stopPropagation()">View Details</a>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-category="bathroom" data-price="189" data-original-order="3" onclick="window.location.href='toiletcleaner.html'" style="cursor: pointer;">
+                    <div class="product-image">
+                        <img src="ImgVid/ProductPage/MainToilet.png" alt="Puregenic Toilet Cleaner">
+                    </div>
+                    <div class="product-info">
+                        <h3>Puregenic Toilet Cleaner</h3>
+                        <p class="product-tagline">Powerful cleaning action</p>
+                        <div class="product-pricing">
+                            <span class="product-value">₹75</span>
+                            <span class="mrp-price">₹99</span>
+                        </div>
+                        <a href="toiletcleaner.html" class="btn-primary" onclick="event.stopPropagation()">View Details</a>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-category="personal" data-price="149" data-original-order="4" onclick="window.location.href='handwash.html'" style="cursor: pointer;">
+                    <div class="product-image">
+                        <img src="ImgVid/ProductPage/MainHand.png" alt="Puregenic Handwash">
+                    </div>
+                    <div class="product-info">
+                        <h3>Puregenic Handwash</h3>
+                        <p class="product-tagline">Gentle care for your hands</p>
+                        <div class="product-pricing">
+                            <span class="product-value">₹89</span>
+                            <span class="mrp-price">₹129</span>
+                        </div>
+                        <a href="handwash.html" class="btn-primary" onclick="event.stopPropagation()">View Details">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="ImgVid/Logos/Logo.JPG" alt="Puregenic Logo" class="footer-logo-image">
+                        <span>Puregenic</span>
+                    </div>
+                    <p>Clean living starts here. Premium cleaning solutions for a healthier home.</p>
+                    <div class="social-icons">
+                        <a href="https://www.instagram.com/puregenic._?igsh=bnhrMjZncmM1ZW84" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://facebook.com/puregenic" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="https://youtube.com/@puregenic?si=aTHkEhTuhnK2VzTk" target="_blank"><i class="fab fa-youtube"></i></a>
+                        <a href="https://wa.me/919309962647" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="#" onclick="showWholesalePopup(); return false;">Products</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

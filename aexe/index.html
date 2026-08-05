@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Puregenic - Clean Living Starts Here</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="ImgVid/Logos/Logo.JPG" alt="Puregenic Logo" class="logo-image">
+                <span>Puregenic</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link active">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" onclick="showWholesalePopup(); return false;" class="nav-link">Products</a>
+                </li>
+                <li class="nav-item">
+                    <a href="catalogue.html" class="nav-link">Catalogue</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">About Us</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+                <li class="nav-item">
+                    <a href="cart.html" class="nav-link cart-link">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-video">
+            <video autoplay muted loop playsinline>
+                <source src="ImgVid/HomePahe/Puregenic_1.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="slogan-container">
+                <h1 class="hero-slogan" id="heroSlogan">Powerful Cleaning, Pure Protection</h1>
+            </div>
+            <p class="hero-subtitle">Experience the future of clean living with Puregenic's premium cleaning solutions</p>
+            <a href="#" onclick="showWholesalePopup(); return false;" class="cta-button">
+                <i class="fas fa-shopping-bag"></i>
+                Shop Now
+            </a>
+        </div>
+    </section>
+
+        <!-- Catalogue Features -->
+    <section class="catalogue-features">
+        <div class="container">
+            <h2>Why Choose Puregenic Products?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-virus"></i>
+                    </div>
+                    <h3>99.9% Germ Protection</h3>
+                    <p>All our products eliminate harmful bacteria and viruses, keeping your family safe and healthy.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Safe for Family</h3>
+                    <p>Gentle formulations that are safe for children, pets, and sensitive skin.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>Quality Assured</h3>
+                    <p>Laboratory tested and certified to meet the highest quality and safety standards.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section class="featured-products">
+        <div class="container">
+            <h2 class="section-title">Featured Products</h2>
+            <div class="products-grid">
+                <div class="product-card" onclick="window.location.href='dishwash.html'" style="cursor: pointer;">
+                    <div class="product-image">
+                        <img src="ImgVid/HomePahe/MainDish.png" alt="Puregenic Dish Wash">
+                        <div class="product-badge">Best Seller</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Puregenic Dish Wash</h3>
+                        <p>Tough on grease, gentle on hands</p>
+                        <a href="dishwash.html" class="btn-secondary" onclick="event.stopPropagation()">View Details</a>
+                    </div>
+                </div>
+                
+                <div class="product-card" onclick="window.location.href='floorcleaner.html'" style="cursor: pointer;">
+                    <div class="product-image">
+                        <img src="ImgVid/HomePahe/MainFloor.png" alt="Puregenic Floor Cleaner">
+                        <div class="product-badge">Popular</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Puregenic Floor Cleaner</h3>
+                        <p>Sparkling clean floors, every time</p>
+                        <a href="floorcleaner.html" class="btn-secondary" onclick="event.stopPropagation()">View Details</a>
+                    </div>
+                </div>
+                
+                <div class="product-card" onclick="window.location.href='glasscleaner.html'" style="cursor: pointer;">
+                    <div class="product-image">
+                        <img src="ImgVid/HomePahe/MainGlass.png" alt="Puregenic Glass Cleaner">
+                    </div>
+                    <div class="product-info">
+                        <h3>Puregenic Glass Cleaner</h3>
+                        <p>Crystal clear shine, streak-free</p>
+                        <a href="glasscleaner.html" class="btn-secondary" onclick="event.stopPropagation()">View Details</a>
+                    </div>
+                </div>
+                
+                <div class="product-card" onclick="window.location.href='toiletcleaner.html'" style="cursor: pointer;">
+                    <div class="product-image">
+                        <img src="ImgVid/HomePahe/MainToilet.png" alt="Puregenic Toilet Cleaner">
+                        <div class="product-badge">New</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Puregenic Toilet Cleaner</h3>
+                        <p>Powerful germ protection for bathrooms</p>
+                        <a href="toiletcleaner.html" class="btn-secondary" onclick="event.stopPropagation()">View Details</a>
+                    </div>
+                </div>
+                
+                <div class="product-card" onclick="window.location.href='handwash.html'" style="cursor: pointer;">
+                    <div class="product-image">
+                        <img src="ImgVid/HomePahe/MainHand.png" alt="Puregenic Handwash">
+                    </div>
+                    <div class="product-info">
+                        <h3>Puregenic Handwash</h3>
+                        <p>Gentle care for your hands</p>
+                        <a href="handwash.html" class="btn-secondary" onclick="event.stopPropagation()">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Offer Section -->
+    <section class="offer-section">
+        <div class="container">
+            <div class="offer-banner">
+                <div class="offer-content">
+                    <div class="offer-badge">Limited Time Offer</div>
+                    <h2>Flat 20% OFF</h2>
+                    <p>On All Products</p>
+                    <a href="#" onclick="showWholesalePopup(); return false;" class="btn-offer">
+                        <i class="fas fa-tag"></i>
+                        Shop Now & Save
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="ImgVid/Logos/Logo.JPG" alt="Puregenic Logo" class="footer-logo-image">
+                        <span>Puregenic</span>
+                    </div>
+                    <p>Clean living starts here. Premium cleaning solutions for a healthier home.</p>
+                    <div class="social-icons">
+                        <a href="https://www.instagram.com/puregenic._?igsh=bnhrMjZncmM1ZW84" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://facebook.com/puregenic" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="https://youtube.com/@puregenic?si=aTHkEhTuhnK2VzTk" target="_blank"><i class="fab fa-youtube"></i></a>
+                        <a href="https://wa.me/919309962647" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="#" onclick="showWholesalePopup(); return false;">Products</a></li>
+                        <li><a href="catalogue.html">Catalogue</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-phone"></i> <a href="tel:+919309962647" onclick="makeCall('+919309962647')">+91 93099 62647</a></li>
+                        <li><i class="fas fa-envelope"></i> <a href="mailto:info@puregenic.com" onclick="openEmail('info@puregenic.com')">info@puregenic.com</a></li>
+                        <li><i class="fas fa-map-marker-alt"></i> <a href="https://maps.app.goo.gl/vaq2sPC59XiznVtw9?g_st=iw" target="_blank" onclick="openMap('https://maps.app.goo.gl/vaq2sPC59XiznVtw9?g_st=iw')">Puregenic 1382 E Ward, Shahunagar,Rajarampuri Kolhapur. - 416008</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Puregenic. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
